@@ -1,0 +1,1 @@
+.DS_Store # macOS desktop services store Thumbs.db # Windows thumbnail cache *.log # Log files *.tmp # Temporary files *.bak # Backup files temp/ # Temporary directories .env # Environment variables (often contains sensitive data)
